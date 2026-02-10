@@ -1,73 +1,117 @@
-# React + TypeScript + Vite
+📄 Gerador de Currículo Online (MVP)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Um aplicativo web simples e funcional para criação de currículos profissionais, com pré-visualização em tempo real e exportação em PDF.
 
-Currently, two official plugins are available:
+Este projeto foi desenvolvido como MVP, com foco em funcionalidade, organização de código e experiência do usuário.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Funcionalidades
 
-## React Compiler
+✅ Preenchimento de dados pessoais
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+✅ Cargo desejado e resumo profissional
 
-## Expanding the ESLint configuration
+✅ Formação acadêmica
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+✅ Cursos complementares (dinâmicos)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+✅ Experiência profissional com:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+empresa
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+cargo
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+período trabalhado (início → fim ou atual)
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+descrição
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+✅ Pré-visualização do currículo em tempo real
+
+✅ Download do currículo em PDF
+
+✅ Interface responsiva (desktop e mobile)
+
+🛠️ Tecnologias utilizadas
+
+React
+
+TypeScript
+
+Tailwind CSS
+
+Context API (gerenciamento de estado)
+
+react-to-print (geração de PDF)
+
+Vite
+
+📷 Preview do projeto
+
+### Tela principal
+![Home](src/assets/imagens/curriculoFacil.png)
+
+🧠 Estrutura do projeto
+src/
+ ├─ components/
+ │  ├─ preview/
+ │  │  └─ ResumePreview.tsx
+ │  ├─ DownloadPdfButton.tsx
+ │  └─ forms/
+ ├─ context/
+ │  ├─ ResumeContext.tsx
+ │  └─ ResumeProvider.tsx
+ ├─ pages/
+ │  └─ Home.tsx
+ ├─ types/
+ │  └─ Resume.ts
+ └─ App.tsx
+
+📦 Como rodar o projeto localmente
+# Clone o repositório
+git clone https://github.com/seu-usuario/seu-repositorio.git
+
+# Acesse a pasta
+cd gerador-curriculo
+
+# Instale as dependências
+npm install
+
+# Rode o projeto
+npm run dev
+
+⚠️ Observações importantes
+
+Este projeto é um MVP funcional
+
+Algumas melhorias visuais e ajustes estão planejados, como:
+
+Correção da duplicação do preview em cenários específicos
+
+Refinamento do design
+
+Layout mais próximo de um currículo A4
+
+Quebra automática de páginas no PDF
+
+Essas melhorias fazem parte da evolução natural do projeto.
+
+🎯 Objetivo do projeto
+
+Este projeto foi criado com o objetivo de:
+
+Consolidar conhecimentos em React + TypeScript
+
+Praticar gerenciamento de estado com Context API
+
+Trabalhar com componentização e formulários dinâmicos
+
+Criar um projeto real para portfólio
+
+👨‍💻 Autor
+
+Leonardo Abraão Assis
+
+Desenvolvedor Front-end em transição de carreira
+
+Foco em React, React Native e aplicações reais
+
+Sempre buscando evoluir e melhorar projetos existentes
